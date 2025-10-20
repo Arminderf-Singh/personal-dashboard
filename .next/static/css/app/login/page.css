@@ -1,0 +1,195 @@
+/*!************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[3]!./src/components/auth/LoginForm.module.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************/
+.LoginForm_form__b5TC_ {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.LoginForm_formGroup__OnKqu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.LoginForm_label__z_Xmg {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #e2e8f0;
+  margin-bottom: 0.25rem;
+}
+
+.LoginForm_input__PV2bP {
+  width: 100%;
+  background: rgba(31, 41, 55, 0.5);
+  border: 1px solid rgba(71, 85, 105, 0.5);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: #f1f5f9;
+  font-size: 1rem;
+}
+
+.LoginForm_input__PV2bP:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+}
+
+.LoginForm_error__W4Bmq {
+  font-size: 0.875rem;
+  color: #f87171;
+  margin-top: 0.25rem;
+}
+
+.LoginForm_forgotPassword__X1Ule {
+  font-size: 0.875rem;
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.LoginForm_forgotPassword__X1Ule:hover {
+  text-decoration: underline;
+}
+
+.LoginForm_button__HcqdT {
+  width: 100%;
+  background: linear-gradient(to right, #2563eb, #7c3aed);
+  color: white;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.LoginForm_button__HcqdT:hover {
+  background: linear-gradient(to right, #1d4ed8, #6d28d9);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+/*!**************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[3]!./src/app/login/login.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************/
+.login_container__kitvQ {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  padding: 1rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.login_background__mnwVZ {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.login_backgroundElement__d8rAF {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(96px);
+}
+
+.login_background1__VcbCF {
+  top: 25%;
+  left: 25%;
+  width: 24rem;
+  height: 24rem;
+  background: rgba(128, 0, 128, 0.2); 
+}
+
+.login_background2__4eGYf {
+  bottom: 33%;
+  right: 25%;
+  width: 20rem;
+  height: 20rem;
+  background: rgba(0, 0, 255, 0.2); 
+}
+
+.login_background3___zIzY {
+  top: 33%;
+  right: 33%;
+  width: 16rem;
+  height: 16rem;
+  background: rgba(75, 0, 130, 0.3); 
+}
+
+.login_content__CW_6z {
+  position: relative;
+  width: 100%;
+  max-width: 28rem;
+  z-index: 10;
+}
+
+.login_glassCard__LzGLp {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.login_branding__Rusm8 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login_brandIcon__MMea3 {
+  margin: 0 auto;
+  background: linear-gradient(to right, #3b82f6, #8b5cf6, #6366f1);
+  width: 4rem;
+  height: 4rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.login_brandIcon__MMea3 svg {
+  width: 2rem;
+  height: 2rem;
+  color: white;
+}
+
+.login_title__r1aBc {
+  font-size: 1.875rem;
+  font-weight: bold;
+  background: linear-gradient(to right, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.login_subtitle__JqAz7 {
+  color: #9ca3af;
+  margin-top: 0.5rem;
+}
+
+.login_signupLink__aRT52 {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.login_signupLink__aRT52 a {
+  color: #60a5fa;
+  font-weight: 600;
+  margin-left: 0.25rem;
+}
+
+.login_signupLink__aRT52 a:hover {
+  color: #93c5fd;
+  text-decoration: underline;
+}
